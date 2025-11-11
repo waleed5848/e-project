@@ -1,0 +1,365 @@
+.navbar {
+       position: fixed !important;
+       top: 0;
+       left: 0;
+       right: 0;
+       width: 100%;
+       z-index: 9999; /* Higher z-index to ensure it stays above Bootstrap elements */
+       background-color: #fff; /* Explicit background to prevent transparency */
+       box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Optional: subtle shadow for visibility */
+   }
+  .container:first-of-type {
+  margin-top: 80px;
+}
+/* Nested dropdown custom CSS */
+.dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu > .dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-left: 0.1rem;
+  margin-right: 0.1rem;
+}
+
+.dropdown-submenu:hover > .dropdown-menu,
+.dropdown-submenu:focus-within > .dropdown-menu {
+  display: block;
+}
+
+/* Style for navlinks */
+.nav-link {
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Bottom border for non-dropdown navlinks */
+.nav-link:not(.dropdown-toggle)::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 4px;
+  bottom: 0;
+  left: 0;
+  background-color: #007bff;
+  transition: width 0.3s ease;
+}
+
+.nav-link:not(.dropdown-toggle):hover::after {
+  width: 100%;
+}
+
+/* Bottom border for dropdown-toggle (Products link) */
+.nav-link.dropdown-toggle::before {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 4px;
+  bottom: 0;
+  left: 0;
+  background-color: #007bff;
+  transition: width 0.3s ease;
+}
+
+.nav-link.dropdown-toggle:hover::before {
+  width: 100%;
+}
+
+/* Style the caret for nav-link dropdown-toggle */
+.nav-link.dropdown-toggle::after {
+  display: inline-block;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+  border-top: 0.3em solid;
+  border-right: 0.3em solid transparent;
+  border-left: 0.3em solid transparent;
+  position: relative;
+  background-color: transparent;
+  width: auto;
+  height: auto;
+}
+
+/* Active link styling */
+.nav-link.active::after,
+.nav-link.active.dropdown-toggle::before {
+  width: 100%;
+}
+
+/* Hover color for navlinks */
+.nav-link:hover {
+  color: #0056b3;
+}
+
+/* Dropdown item styling */
+.dropdown-item {
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* Bottom border for non-dropdown-toggle dropdown items */
+.dropdown-item:not(.dropdown-toggle)::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 4px;
+  bottom: 0;
+  left: 0;
+  background-color: #007bff;
+  transition: width 0.3s ease;
+}
+
+.dropdown-item:not(.dropdown-toggle):hover::after {
+  width: 100%;
+}
+
+/* Bottom border for dropdown-toggle dropdown items (Furniture, Lightings) */
+.dropdown-item.dropdown-toggle::before {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 4px;
+  bottom: 0;
+  left: 0;
+  background-color: #007bff;
+  transition: width 0.3s ease;
+}
+
+.dropdown-item.dropdown-toggle:hover::before {
+  width: 100%;
+}
+
+/* Style the caret for dropdown-item dropdown-toggle */
+.dropdown-item.dropdown-toggle::after {
+  display: inline-block;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+  border-top: 0.3em solid;
+  border-right: 0.3em solid transparent;
+  border-left: 0.3em solid transparent;
+  position: relative;
+  background-color: transparent;
+  width: auto;
+  height: auto;
+}
+
+/* Clean up dropdown menu */
+.dropdown-menu {
+  border: none;
+}
+
+/* Smooth dropdown transition */
+.dropdown-submenu > .dropdown-menu {
+  transition: all 0.3s ease;
+}
+
+/* footer */
+
+:root {
+    --primary: #0070f3;
+    --primary-foreground: #ffffff;
+    --background: #ffffff;
+    --foreground: #000000;
+    --muted: #f5f5f5;
+    --muted-foreground: #737373;
+    --border: #e5e5e5;
+    --radius: 0.5rem;
+}
+
+[data-theme="dark"] {
+    --primary: #0070f3;
+    --primary-foreground: #ffffff;
+    --background: #1a1a1a;
+    --foreground: #ffffff;
+    --muted: #2a2a2a;
+    --muted-foreground: #a3a3a3;
+    --border: #404040;
+}
+
+.footer {
+    background-color: var(--background);
+    border-top: 1px solid var(--border);
+    font-size: 0.875rem;
+}
+
+.footer__logo {
+    border-radius: var(--radius);
+    object-fit: cover;
+}
+
+.footer__heading {
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.footer__link {
+    color: var(--muted-foreground);
+    text-decoration: none;
+    transition: color 0.2s;
+    display: inline-block;
+    margin-bottom: 0.5rem;
+}
+
+.footer__link:hover {
+    color: var(--foreground);
+}
+
+.footer__social-link {
+    color: var(--foreground);
+    transition: transform 0.2s;
+}
+
+.footer__social-link:hover {
+    transform: translateY(-2px);
+}
+
+.footer__about-summary {
+    cursor: pointer;
+    color: var(--foreground);
+    font-weight: 500;
+}
+
+.footer__about-summary::-webkit-details-marker {
+    display: none;
+}
+
+.footer__about-summary::after {
+    content: '+';
+    margin-left: 0.5rem;
+}
+
+.footer__about[open] .footer__about-summary::after {
+    content: '-';
+}
+
+.footer__about-content {
+    color: var(--muted-foreground);
+    font-size: 0.875rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.footer__contact {
+    font-style: normal;
+    font-size: 0.875rem;
+    color: var(--muted-foreground);
+}
+
+.footer__copyright {
+    color: var(--muted-foreground);
+    font-size: 0.75rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .footer__social-link svg {
+        transition: transform 0.2s ease;
+    }
+    
+    .footer__social-link:hover svg {
+        transform: translateY(-2px);
+    }
+}
+
+
+@keyframes typing {
+
+  0.00% { content: ""; }
+  1.75% { content: "R"; }
+  3.51% { content: "Re"; }
+  5.26% { content: "Red"; }
+  7.02% { content: "Rede"; }
+  8.77% { content: "Redef"; }
+  10.53% { content: "Redefi"; }
+  12.28% { content: "Redefin"; }
+  14.04% { content: "Redefine"; }
+  15.79% { content: "Redefined!"; }
+  17.54% { content: "Redefined!"; }
+  19.30% { content: "Redefine"; }
+  21.05% { content: "Redefin"; }
+  22.81% { content: "Redefi"; }
+  24.56% { content: "Redef"; }
+  26.32% { content: "Rede"; }
+  28.07% { content: "Red"; }
+  29.83% { content: "Re"; }
+  31.58% { content: "R"; }
+  33.33% { content: ""; }
+
+ 
+  35.09% { content: "E"; }
+  36.84% { content: "El"; }
+  38.60% { content: "Elev"; }
+  40.35% { content: "Elevat"; }
+  42.11% { content: "Elevate"; }
+  43.86% { content: "Elevated!"; }
+  45.61%, 47.37% { content: "Elevated!"; } 
+  49.12% { content: "Elevate"; }
+  50.88% { content: "Elevat"; }
+  52.63% { content: "Elev"; }
+  54.39% { content: "Ele"; }
+  56.14% { content: "El"; }
+  57.89% { content: "E"; }
+  59.65% { content: ""; }
+  61.40%, 66.67% { content: ""; } 
+
+  68.42% { content: "P"; }
+  70.18% { content: "Pe"; }
+  71.93% { content: "Perf"; }
+  72.68% { content: "Perfect"; }
+  77.19% { content: "Perfected!"; } 
+  78.95% { content: "Perfect"; }
+  80.70% { content: "Perfec"; }
+  82.46% { content: "Perfe"; }
+  84.21% { content: "Perf"; }
+  85.96% { content: "Per"; }
+  87.72% { content: "Pe"; }
+  89.47% { content: "P"; }
+  91.23% { content: ""; }
+  92.98%, 100% { content: ""; }
+}
+
+  @keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.typewriter {
+  --caret: currentcolor;
+}
+
+.typewriter::before {
+  content: "";
+  animation: typing 10s infinite;
+}
+
+.typewriter::after {
+  content: "";
+  border-right: 1px solid var(--caret);
+  animation: blink 0.5s linear infinite;
+}
+
+.typewriter.thick::after {
+  border-right: 1ch solid var(--caret);
+}
+
+.typewriter.nocaret::after {
+  border-right: 0;
+}
+
+
+@media (prefers-reduced-motion) {
+  .typewriter::after {
+    animation: none;
+  }
+  
+  @keyframes sequencePopup {
+    0%, 100% { content: "Redefined!"; }
+    75% { content: "Elevated!"; }
+    100% { content: "Perfected!"; }
+  }
+
+  .typewriter::before {
+    content: "developer";
+    animation: sequencePopup 10s linear infinite;
+  }
+}

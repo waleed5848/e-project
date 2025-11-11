@@ -1,0 +1,460 @@
+.navbar {
+       position: fixed !important;
+       top: 0;
+       left: 0;
+       right: 0;
+       width: 100%;
+       z-index: 9999; /* Higher z-index to ensure it stays above Bootstrap elements */
+       background-color: #fff; /* Explicit background to prevent transparency */
+       box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Optional: subtle shadow for visibility */
+   }
+   .container:first-of-type {
+  margin-top: 80px;
+}
+/* Nested dropdown custom CSS */
+.dropdown-submenu {
+  position: relative;
+}
+
+.dropdown-submenu > .dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-left: 0.1rem;
+  margin-right: 0.1rem;
+}
+
+.dropdown-submenu:hover > .dropdown-menu,
+.dropdown-submenu:focus-within > .dropdown-menu {
+  display: block;
+}
+
+/* Style for navlinks */
+.nav-link {
+  position: relative;
+  transition: color 0.3s ease;
+  font-size: clamp(0.9rem, 2vw, 1rem); /* Responsive font size */
+}
+
+/* Bottom border for non-dropdown navlinks */
+.nav-link:not(.dropdown-toggle)::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 4px;
+  bottom: 0;
+  left: 0;
+  background-color: #007bff;
+  transition: width 0.3s ease;
+}
+
+.nav-link:not(.dropdown-toggle):hover::after {
+  width: 100%;
+}
+
+/* Bottom border for dropdown-toggle (Products link) */
+.nav-link.dropdown-toggle::before {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 4px;
+  bottom: 0;
+  left: 0;
+  background-color: #007bff;
+  transition: width 0.3s ease;
+}
+
+.nav-link.dropdown-toggle:hover::before {
+  width: 100%;
+}
+
+/* Style the caret for nav-link dropdown-toggle */
+.nav-link.dropdown-toggle::after {
+  display: inline-block;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+  border-top: 0.3em solid;
+  border-right: 0.3em solid transparent;
+  border-left: 0.3em solid transparent;
+  position: relative;
+  background-color: transparent;
+  width: auto;
+  height: auto;
+}
+
+/* Active link styling */
+.nav-link.active::after,
+.nav-link.active.dropdown-toggle::before {
+  width: 100%;
+}
+
+/* Hover color for navlinks */
+.nav-link:hover {
+  color: #0056b3;
+}
+
+/* Dropdown item styling */
+.dropdown-item {
+  position: relative;
+  transition: color 0.3s ease;
+  font-size: clamp(0.85rem, 1.8vw, 0.95rem);
+}
+
+/* Bottom border for non-dropdown-toggle dropdown items */
+.dropdown-item:not(.dropdown-toggle)::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 4px;
+  bottom: 0;
+  left: 0;
+  background-color: #007bff;
+  transition: width 0.3s ease;
+}
+
+.dropdown-item:not(.dropdown-toggle):hover::after {
+  width: 100%;
+}
+
+/* Bottom border for dropdown-toggle dropdown items */
+.dropdown-item.dropdown-toggle::before {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 4px;
+  bottom: 0;
+  left: 0;
+  background-color: #007bff;
+  transition: width 0.3s ease;
+}
+
+.dropdown-item.dropdown-toggle:hover::before {
+  width: 100%;
+}
+
+/* Style the caret for dropdown-item dropdown-toggle */
+.dropdown-item.dropdown-toggle::after {
+  display: inline-block;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+  border-top: 0.3em solid;
+  border-right: 0.3em solid transparent;
+  border-left: 0.3em solid transparent;
+  position: relative;
+  background-color: transparent;
+  width: auto;
+  height: auto;
+}
+
+/* Clean up dropdown menu */
+.dropdown-menu {
+  border: none;
+}
+
+/* Smooth dropdown transition */
+.dropdown-submenu > .dropdown-menu {
+  transition: all 0.3s ease;
+}
+
+/* Footer */
+:root {
+  --primary: #0070f3;
+  --primary-foreground: #ffffff;
+  --background: #ffffff;
+  --foreground: #000000;
+  --muted: #f5f5f5;
+  --muted-foreground: #737373;
+  --border: #e5e5e5;
+  --radius: 0.5rem;
+}
+
+[data-theme="dark"] {
+  --primary: #0070f3;
+  --primary-foreground: #ffffff;
+  --background: #1a1a1a;
+  --foreground: #ffffff;
+  --muted: #2a2a2a;
+  --muted-foreground: #a3a3a3;
+  --border: #404040;
+}
+
+.footer {
+  background-color: var(--background);
+  border-top: 1px solid var(--border);
+  font-size: clamp(0.75rem, 2vw, 0.875rem);
+  padding: 2rem 1rem; /* Reduced padding for smaller screens */
+}
+
+.footer__logo {
+  border-radius: var(--radius);
+  object-fit: contain;
+  max-width: 40%;
+  height: auto;
+}
+
+.footer__heading {
+  font-size: clamp(0.8rem, 2vw, 0.875rem);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.footer__link {
+  color: var(--muted-foreground);
+  text-decoration: none;
+  transition: color 0.2s;
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  font-size: clamp(0.75rem, 1.8vw, 0.85rem);
+}
+
+.footer__link:hover {
+  color: var(--foreground);
+}
+
+.footer__social-link {
+  color: var(--foreground);
+  transition: transform 0.2s;
+}
+
+.footer__social-link:hover {
+  transform: translateY(-2px);
+}
+
+.footer__about-summary {
+  cursor: pointer;
+  color: var(--foreground);
+  font-weight: 500;
+}
+
+.footer__about-summary::-webkit-details-marker {
+  display: none;
+}
+
+.footer__about-summary::after {
+  content: '+';
+  margin-left: 0.5rem;
+}
+
+.footer__about[open] .footer__about-summary::after {
+  content: '-';
+}
+
+.footer__about-content {
+  color: var(--muted-foreground);
+  font-size: clamp(0.75rem, 1.8vw, 0.875rem);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.footer__contact {
+  font-style: normal;
+  font-size: clamp(0.75rem, 1.8vw, 0.875rem);
+  color: var(--muted-foreground);
+}
+
+.footer__copyright {
+  color: var(--muted-foreground);
+  font-size: clamp(0.65rem, 1.5vw, 0.75rem);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .footer__social-link svg {
+    transition: transform 0.2s ease;
+  }
+
+  .footer__social-link:hover svg {
+    transform: translateY(-2px);
+  }
+}
+
+/* Feedback Section */
+.h2 {
+  font-size: clamp(1.8rem, 5vw, 2.4rem);
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.p {
+  font-size: clamp(1.2rem, 3vw, 1.7rem);
+}
+
+.feedback-section {
+  margin: 0 clamp(1rem, 5vw, 10rem); /* Responsive margins */
+  padding: 1rem;
+}
+
+.rating {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 3.2rem);
+  margin: 2rem 0;
+  flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+:is(.unhappy, .happy, .satisfied) h3 {
+  text-align: center;
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+}
+
+:is(.unhappy, .happy, .satisfied, .response-screen) p:first-child {
+  background-color: #fbfbfb;
+  border: 2px solid black;
+  border-radius: 1rem;
+  font-size: clamp(2.5rem, 8vw, 5.6rem);
+  padding: clamp(0.8rem, 2vw, 1.6rem) clamp(1.2rem, 3vw, 2.4rem);
+  cursor: pointer;
+  margin-bottom: 1.2rem;
+  transition: all 0.3s linear;
+}
+
+:is(.unhappy, .happy, .satisfied) p:first-child:hover {
+  scale: 1.05;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px, rgb(51, 51, 51) 0px 0px 0px 3px;
+}
+
+.feedback-btn {
+  width: 100%;
+  text-align: center;
+  margin: 1rem 0;
+       
+}
+
+.textinput {
+  display: block;
+  width: 100%;
+  max-width: 100%; /* Full width on smaller screens */
+  margin: 1.2rem auto;
+  padding: clamp(0.8rem, 2vw, 1.2rem);
+  font-size: clamp(1rem, 2.5vw, 1.6rem);
+  font-family: "Lexend Deca Light", serif;
+  background-color: #fbfbfb;
+  border: 2px solid #000;
+  border-radius: 0.6rem;
+  color: var(--foreground);
+  resize: vertical;
+  transition: all 0.3s linear;
+}
+
+button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background-color: #007bff;
+  color: #fff;
+  font-size: clamp(1.2rem, 3vw, 1.8rem);
+  border-radius: 0.4rem !important;   /* ✅ matches the input’s rounded corners */
+  font-family: "Lexend Deca Light", serif;
+  padding: 0.5rem 1rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+
+
+
+@media (max-width: 576px) {
+    button {
+        width: 100%;
+        padding: 0.8rem;
+        font-size: clamp(1rem, 2.5vw, 1.4rem);
+        border-top-left-radius: 40px; /* Maintain rounded corners */
+        border-top-right-radius: 40px;
+        border-bottom-left-radius: 40px;
+        border-bottom-right-radius: 40px;
+    }
+}
+
+.active {
+  scale: 1.05;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 2px, rgb(51, 51, 51) 0px 0px 0px 2px;
+  border-radius: 0.6rem;
+}
+
+.response-screen {
+  text-align: center;
+}
+
+.response-screen h3 {
+  margin: 1.2rem 0 3.2rem 0;
+  font-size: clamp(1rem, 2.5vw, 1.4rem);
+}
+
+.response-screen .feedback-button {
+  margin-top: 3.2rem;
+}
+
+/* Media Queries for Responsiveness */
+@media (max-width: 768px) {
+  .feedback-section {
+    margin: 0 1rem; /* Reduce margins on smaller screens */
+  }
+
+  .rating {
+    flex-direction: column; /* Stack rating items vertically */
+    gap: 1.5rem;
+  }
+
+  :is(.unhappy, .happy, .satisfied) p:first-child {
+    font-size: clamp(2rem, 6vw, 3.5rem); /* Smaller emoji size */
+    padding: 0.8rem 1.2rem;
+  }
+
+  .textinput {
+    margin: 1rem 0; /* Remove side margins */
+  }
+
+  .navbar-nav {
+    text-align: center; /* Center nav items on mobile */
+  }
+
+  .dropdown-menu {
+    text-align: center; /* Center dropdown items */
+  }
+
+  .footer .row {
+    flex-direction: column; /* Stack footer columns */
+    text-align: center;
+  }
+
+  .footer__brand,
+  .footer__social {
+    margin-bottom: 1.5rem;
+  }
+
+  .footer__logo {
+    max-width: 120px; /* Smaller logo on mobile */
+  }
+}
+
+@media (max-width: 576px) {
+  .h2 {
+    font-size: clamp(1.5rem, 4vw, 1.8rem);
+  }
+
+  .p {
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+  }
+
+  button {
+    width: 100%;
+    padding: 0.8rem;
+    font-size: clamp(1rem, 2.5vw, 1.4rem);
+  }
+
+  .footer__contact,
+  .footer__link,
+  .footer__copyright {
+    font-size: clamp(0.7rem, 1.8vw, 0.8rem);
+  }
+}
+
+.error-message {
+    color: red;
+    font-size: clamp(0.8rem, 2vw, 0.9rem);
+    margin-top: 0.5rem;
+    text-align: center;
+}
+
+.textinput.invalid {
+    border-color: red;
+    box-shadow: 0 0 5px rgba(255, 0, 0, 0.5);
+}

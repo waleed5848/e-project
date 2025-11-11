@@ -1,0 +1,308 @@
+.navbar {
+       position: fixed !important;
+       top: 0;
+       left: 0;
+       right: 0;
+       width: 100%;
+       z-index: 9999; /* Higher z-index to ensure it stays above Bootstrap elements */
+       background-color: #fff; /* Explicit background to prevent transparency */
+       box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Optional: subtle shadow for visibility */
+   }
+
+   body {
+  padding-top: 70px;
+}
+   .container:first-of-type {
+  margin-top: 80px;
+}
+/* Nested dropdown custom CSS */
+.dropdown-submenu {
+    position: relative;
+}
+
+.dropdown-submenu > .dropdown-menu {
+    top: 0;
+    left: 100%;
+    margin-left: 0.1rem;
+    margin-right: 0.1rem;
+}
+
+.dropdown-submenu:hover > .dropdown-menu,
+.dropdown-submenu:focus-within > .dropdown-menu {
+    display: block;
+}
+
+/* Style for navlinks */
+.nav-link {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Bottom border for non-dropdown navlinks */
+.nav-link:not(.dropdown-toggle)::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 4px;
+    bottom: 0;
+    left: 0;
+    background-color: #007bff;
+    transition: width 0.3s ease;
+}
+
+.nav-link:not(.dropdown-toggle):hover::after {
+    width: 100%;
+}
+
+/* Bottom border for dropdown-toggle (designss link) */
+.nav-link.dropdown-toggle::before {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 4px;
+    bottom: 0;
+    left: 0;
+    background-color: #007bff;
+    transition: width 0.3s ease;
+}
+
+.nav-link.dropdown-toggle:hover::before {
+    width: 100%;
+}
+
+/* Style the caret for nav-link dropdown-toggle */
+.nav-link.dropdown-toggle::after {
+    display: inline-block;
+    margin-left: 0.5rem;
+    vertical-align: middle;
+    border-top: 0.3em solid;
+    border-right: 0.3em solid transparent;
+    border-left: 0.3em solid transparent;
+    position: relative;
+    background-color: transparent;
+    width: auto;
+    height: auto;
+}
+
+/* Active link styling */
+.nav-link.active::after,
+.nav-link.active.dropdown-toggle::before {
+    width: 100%;
+}
+
+/* Hover color for navlinks */
+.nav-link:hover {
+    color: #0056b3;
+}
+
+/* Dropdown item styling */
+.dropdown-item {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Bottom border for non-dropdown-toggle dropdown items */
+.dropdown-item:not(.dropdown-toggle)::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 4px;
+    bottom: 0;
+    left: 0;
+    background-color: #007bff;
+    transition: width 0.3s ease;
+}
+
+.dropdown-item:not(.dropdown-toggle):hover::after {
+    width: 100%;
+}
+
+/* Bottom border for dropdown-toggle dropdown items (Furniture, Lightings) */
+.dropdown-item.dropdown-toggle::before {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 4px;
+    bottom: 0;
+    left: 0;
+    background-color: #007bff;
+    transition: width 0.3s ease;
+}
+
+.dropdown-item.dropdown-toggle:hover::before {
+    width: 100%;
+}
+
+/* Style the caret for dropdown-item dropdown-toggle */
+.dropdown-item.dropdown-toggle::after {
+    display: inline-block;
+    margin-left: 0.5rem;
+    vertical-align: middle;
+    border-top: 0.3em solid;
+    border-right: 0.3em solid transparent;
+    border-left: 0.3em solid transparent;
+    position: relative;
+    background-color: transparent;
+    width: auto;
+    height: auto;
+}
+
+/* Clean up dropdown menu */
+.dropdown-menu {
+    border: none;
+}
+
+/* Smooth dropdown transition */
+.dropdown-submenu > .dropdown-menu {
+    transition: all 0.3s ease;
+}
+
+/* Remove top rounded border for main tab bar links */
+#categoryTabs .nav-link {
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+}
+
+/* products card styling */
+.card {
+    border: none;
+    box-shadow: 0 0.25rem 0.5rem rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+/* .card:hover {
+    transform: scale(1.02);
+} */
+
+.card-img-top {
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}
+
+.card-body {
+    padding: 1rem;
+}
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.card-text {
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.btn-primary {
+    width: 100%;
+}
+
+/* footer */
+
+:root {
+    --primary: #0070f3;
+    --primary-foreground: #ffffff;
+    --background: #ffffff;
+    --foreground: #000000;
+    --muted: #f5f5f5;
+    --muted-foreground: #737373;
+    --border: #e5e5e5;
+    --radius: 0.5rem;
+}
+
+[data-theme="dark"] {
+    --primary: #0070f3;
+    --primary-foreground: #ffffff;
+    --background: #1a1a1a;
+    --foreground: #ffffff;
+    --muted: #2a2a2a;
+    --muted-foreground: #a3a3a3;
+    --border: #404040;
+}
+
+.footer {
+    background-color: var(--background);
+    border-top: 1px solid var(--border);
+    font-size: 0.875rem;
+}
+
+.footer__logo {
+    border-radius: var(--radius);
+    object-fit: cover;
+}
+
+.footer__heading {
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.footer__link {
+    color: var(--muted-foreground);
+    text-decoration: none;
+    transition: color 0.2s;
+    display: inline-block;
+    margin-bottom: 0.5rem;
+}
+
+.footer__link:hover {
+    color: var(--foreground);
+}
+
+.footer__social-link {
+    color: var(--foreground);
+    transition: transform 0.2s;
+}
+
+.footer__social-link:hover {
+    transform: translateY(-2px);
+}
+
+.footer__about-summary {
+    cursor: pointer;
+    color: var(--foreground);
+    font-weight: 500;
+}
+
+.footer__about-summary::-webkit-details-marker {
+    display: none;
+}
+
+.footer__about-summary::after {
+    content: '+';
+    margin-left: 0.5rem;
+}
+
+.footer__about[open] .footer__about-summary::after {
+    content: '-';
+}
+
+.footer__about-content {
+    color: var(--muted-foreground);
+    font-size: 0.875rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.footer__contact {
+    font-style: normal;
+    font-size: 0.875rem;
+    color: var(--muted-foreground);
+}
+
+.footer__copyright {
+    color: var(--muted-foreground);
+    font-size: 0.75rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .footer__social-link svg {
+        transition: transform 0.2s ease;
+    }
+    
+    .footer__social-link:hover svg {
+        transform: translateY(-2px);
+    }
+}

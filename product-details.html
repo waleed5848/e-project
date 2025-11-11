@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+     <link rel="icon" href="assets/images/logo.png">
+    <link href="assets/css/product-details.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/bootstrap/bootstrap-5.3.7-dist/bootstrap-5.3.7-dist/css/bootstrap.min.css">
+    <style>
+        
+    </style>
+</head>
+<body>
+    <!-- Navbar (same as product.html) -->
+    <nav class="navbar navbar-expand-lg bg-white">
+        <div class="container-fluid">
+            <a class="navbar-brand mx-3" href="#">
+                <img style="height: 50px;" src="assets/images/logo.png" alt="">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center mx" id="navbarNavDropdown">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link mx-3" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-3" href="gallery.html">Our Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mx-3" href="designer.html">Our Designers</a>
+                    </li>
+                    <li class="nav-item dropdown active">
+                        <a class="nav-link mx-3 dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Designs
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="designs.html?tab=kitchen">Kitchen</a></li>
+                            <li><a class="dropdown-item" href="designs.html?tab=living-room">Living Room</a></li>
+                            <li><a class="dropdown-item" href="designs.html?tab=office">Office</a></li>
+                            <li><a class="dropdown-item" href="designs.html?tab=bedroom">Bedroom</a></li>
+                            <li><a class="dropdown-item" href="designs.html?tab=bathroom">Bathroom</a></li>
+                        </ul>
+                    </li>
+                    <!-- products link -->
+        <li class="nav-item dropdown">
+          <a class="nav-link mx-3 dropdown-toggle" href="" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Products
+          </a>
+          
+<ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="product.html?tab=furniture">Furniture</a></li>
+    <li><a class="dropdown-item" href="product.html?tab=living-room">Lightings</a></li>
+    <li><a class="dropdown-item" href="product.html?tab=office">Decor</a></li>
+    <li><a class="dropdown-item" href="product.html?tab=bedroom">Kitchen</a></li>
+    <li><a class="dropdown-item" href="product.html?tab=bathroom">Bathroom</a></li>
+</ul>
+        </li>
+
+                    
+                    <li class="nav-item">
+          <a class="nav-link mx-3" href="about.html">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link mx-3" href="contact.html">Contact Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link mx-3" href="feedback.html">Feedback</a>
+        </li>
+        <li class="nav-item btn-dark">
+        <a class="nav-link mx-3 text-white " style="background-color:#007bff; border-radius: 0.4rem;" href="atc-checkout.html">Your Cart</a>
+      </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        
+        <div class="row product-container d-flex align-items-start mt-5">
+            <div class="col-md-5 mt-5">
+                <div id="productCarousel" class="carousel slide " data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img id="carousel-image-1" src="" alt="Product Image 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img id="carousel-image-2" src="" alt="Product Image 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img id="carousel-image-3" src="" alt="Product Image 3">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+            <div class="col-md-7 product-details">
+                <h1 id="product-title" class="product-title"></h1>
+                <p id="product-price" class="product-price"></p>
+                <p id="product-description" class="product-description">This is a beautifully crafted interior design product, perfect for enhancing your living space with style and comfort.</p>
+                <button id="add-to-cart" class="btn btn-primary">Add to Cart</button>
+                <div class="reviews">
+                    <h3>Customer Reviews</h3>
+                    <div class="review">
+                        <div class="rating">★★★★☆ (4/5)</div>
+                        <p>Great design! Very satisfied with the quality. - John D.</p>
+                    </div>
+                    <div class="review">
+                        <div class="rating">★★★★★ (5/5)</div>
+                        <p>Exceeded my expectations, highly recommend! - Sarah K.</p>
+                    </div>
+                    <div class="review">
+                        <div class="rating">★★★☆☆ (3/5)</div>
+                        <p>Good but could be more durable. - Mike T.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+  <footer class="footer py-4" itemscope itemtype="http://schema.org/Organization">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Updated: Added meta description and alt text for SEO -->
+                <div class="col-12 col-md-3">
+                    <div class="footer__brand">
+                        <img src="assets/images/logo.png" alt="E-commerce Store Logo" class="footer__logo"  height="40" itemprop="logo">
+                        <p class="footer__tagline mb-2 mt-2" itemprop="slogan">Your Modern Interior Design Solution</p>
+                    </div>
+                    <!-- Added: Contact information with semantic markup -->
+                    <address class="footer__contact mt-3">
+                        <div class="d-flex align-items-center mb-2">
+                            <svg class="me-2" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/>
+                            </svg>
+                            <span itemprop="address">123 Shopping Ave, Digital City</span>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <svg class="me-2" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                                <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"/>
+                            </svg>
+                            <a href="tel:+1234567890" class="footer__link" itemprop="telephone">+123 456 7890</a>
+                        </div>
+                    </address>
+                </div>
+                <!-- Updated: Quick links with proper semantic structure -->
+                <div class="col-12 col-md-6">
+                    <nav class="row" aria-label="Footer Navigation">
+                        <div class="col-6">
+                            
+                            <ul class="list-unstyled footer__list">
+                               <li><a href="index.html" class="footer__link">Home</a></li>
+                                <li><a href="designer.html" class="footer__link">Our Designers</a></li>
+                                <li><a href="gallery.html" class="footer__link">Gallery</a></li>
+                                <li><a href="about.html" class="footer__link">About Us</a></li>
+                                <li><a href="contact.html" class="footer__link">Contact Us</a></li>
+                                <li><a href="feedback.html" class="footer__link">Feedback</a></li>
+                                
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <a href="designs.html" class="footer__heading">Designs</a>
+                            <ul class="list-unstyled footer__list">
+                                <li><a href="designs.html?tab=kitchen" class="footer__link">Kitchen</a></li>
+                                <li><a href="designs.html?tab=living-room" class="footer__link">Living Room</a></li>
+                                <li><a href="designs.html?tab=office" class="footer__link">Office</a></li>
+                                <li><a href="designs.html?tab=bedroom" class="footer__link">Bedroom</a></li>
+                                <li><a href="designs.html?tab=bathroom" class="footer__link">Bathroom</a></li>
+                            </ul>
+                        </div>
+                        
+                    </nav>
+                </div>
+                <!-- Added: Social links with accessibility improvements -->
+                <div class="col-12 col-md-3">
+                   <div class="col-6">
+                            <a href="product.html" class="footer__heading">Products</a>
+                            <ul class="list-unstyled footer__list">
+                                <li><a href="product.html?tab=furniture" class="footer__link">Furniture</a></li>
+                                <li><a href="product.html?tab=lighting" class="footer__link">Lighting</a></li>
+                                <li><a href="product.html?tab=decor" class="footer__link">Decor</a></li>
+                                <li><a href="product.html?tab=kitchen" class="footer__link">Kitchen</a></li>
+                                <li><a href="product.html?tab=bathroom" class="footer__link">Bathroom</a></li>
+                            </ul>
+                        </div>
+                    
+                </div>
+            </div>
+            
+            <!-- Updated: Copyright with current year -->
+            <div class="footer__bottom text-center mt-4">
+                <small class="footer__copyright">&copy; <span id="currentYear"></span> Home Styler. All rights reserved.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/jquery/jquery-3.7.1.min.js"></script>
+    <script src="assets/bootstrap/bootstrap-5.3.7-dist/bootstrap-5.3.7-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/product-details.js"> </script>
+</body>
+</html>
